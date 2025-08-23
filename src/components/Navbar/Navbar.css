@@ -1,5 +1,5 @@
 .nav-container {
-    position: fixed;
+    position: sticky;
     z-index: 3;
     top: 0;
     left: 0;
@@ -19,14 +19,14 @@
     justify-self: start;
     margin-left: 20px;
     color: #fff;
-    margin-top: 3vh;
+    margin-top: 4vh;
     cursor: pointer;
   }
   
   .navbar-cart {
     font-size: 25px;
     margin-right: 20px;
-    margin-top: 3vh;
+    margin-top: 4vh;
     cursor: pointer;
     text-decoration: none;
   }
